@@ -1,0 +1,19 @@
+# Personal working folders (kept local only)
+output/
+Notes/
+notes/
+mid/
+
+# Visual Studio & CMake build directories
+.vs/
+out/
+build/
+cmake-build-*/
+*_artefacts/
+
+# OS & editor clutter
+*.user
+*.suo
+*.log
+.DS_Store
+Thumbs.db
