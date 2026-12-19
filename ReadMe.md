@@ -13,8 +13,12 @@ Chordophany is a C++ / JUCE MIDI chord workstation and voice-leading workshop de
 
 ![Chordophany Main UI](docs/Chordophany-00_ClearState.jpg)
 - **Progression Sequence & Path Chart:** Synced horizontal sequence cards and beat-proportional voice-leading graph with drag-to-reorder, per-step beat lengths (`0.5b`–bar), amber `Rest` steps, and 15 built-in preset progressions.
+
+![Chordophany Getting Started](Chordophany-03_Setting-a-chord.jpg)
 - **Play Modes & Articulation:**
   - **Pad:** Simultaneous sustained chord voicing.
+ 
+![Chordophany Main UI](Chordophany-04_Setting-a-chord.jpg)
   - **Strum:** Low-to-high note roll with selectable **Strum Speed (`Fast` / `Med` / `Slow`)**.
   - **Arp:** 12 proportionally mapped patterns (`Core`, `Keys`, `Guitar`, `Banjo`), `8th / 16th` subdivision, and `Off / Soft / Loose` micro-timing humanization.
 - **DAW & MIDI Workflow:** Streams real-time MIDI out synced to host transport and BPM (e.g., MuLab 10), plus standalone auditioning, one-click **Drag MIDI**, **Export MIDI** (`.mid`), **Load MIDI** (`.mid`), **Panic** (`All Notes Off`), and a built-in scrollable **ReadMe**.
