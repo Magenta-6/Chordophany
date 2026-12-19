@@ -10,6 +10,7 @@ Chordophany is a C++ / JUCE MIDI chord workstation and voice-leading workshop de
 - **Voicing Spreads:** Switch between `Close`, `Drop 2`, and `Open` upper-structure spreads.
 - **Root, Slash Bass & Chord Banks:** 12-note Root selector (`C`–`B`, including `D / Drop D`), `/Bass` override row for slash chords, and 24 core chord pads across **Bank 1 (Standard)** and **Bank 2 (Complex & Extensions)** (with 36 total chord types recognized across presets, Note Clock identification, and `.mid` import).
 - **3-Ring Note Clock:** Interactive chromatic pitch wheel (`Bass C2–B2`, `Mid C3–B3`, `High C4–B4`, plus `C5+` octave-fold badges) supporting up to 6-note custom voicings and live sequence-card editing.
+![Chordophany Main UI](docs/Chordophany-00_ClearState.jpg)
 - **Progression Sequence & Path Chart:** Synced horizontal sequence cards and beat-proportional voice-leading graph with drag-to-reorder, per-step beat lengths (`0.5b`–bar), amber `Rest` steps, and 15 built-in preset progressions.
 - **Play Modes & Articulation:**
   - **Pad:** Simultaneous sustained chord voicing.
